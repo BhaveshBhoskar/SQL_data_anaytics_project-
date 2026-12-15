@@ -1,7 +1,5 @@
 # SQL Data Analytics Project
 
-⭐ If this project helps you, star the repository so other learners can find it too.
-
 You explore a sales database step by step, then go deeper with trends, segments and two full reports.
 
 **New here? Open the setup guide in the `00_setup` folder.** It walks you through installing SQL Server and creating the database, on Windows and Mac, with the fixes for the common errors.
