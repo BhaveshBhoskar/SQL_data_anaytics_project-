@@ -1,7 +1,5 @@
 # SQL Data Analytics Project
 
-The materials of the data analytics project: the data, every query from the videos, and the project roadmap.
-
 ⭐ If this project helps you, star the repository so other learners can find it too.
 
 You explore a sales database step by step, then go deeper with trends, segments and two full reports.
